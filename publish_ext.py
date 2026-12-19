@@ -4,7 +4,7 @@ import json, os, hashlib, shutil
 EXT_ID = "com.lgyz.mt.ext.avplayer"
 PKG_NAME = "MTAVPlayerExt.mtextra"
 SRC = "/home/user/Doubao/chats/38454134684708866/MT-Manager-UNOFFICIAL-iOS-Editon/extensions/avplayer"
-VERSION = "1.2.1"
+VERSION = "1.2.2"
 
 def sha256(p):
     h = hashlib.sha256()
